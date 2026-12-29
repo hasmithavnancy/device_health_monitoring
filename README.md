@@ -1,3 +1,4 @@
+
 # Device Health Prognostics Framework
 
 A working full-stack prototype for continuous condition monitoring, threshold-based fault diagnosis, and machine-learning-assisted risk assessment of a laptop/computer.
@@ -134,3 +135,6 @@ All `/api/*` endpoints except `/api/health` and `/api/auth/*` require `Authoriza
 - **`ModuleNotFoundError: pandas / sklearn`** — install exact pinned versions from `python-service/requirements.txt` with `python -m pip install`.
 - **Port already in use** — set `PYTHON_PORT` or `PORT` environment variables.
 - **Reset demo state** — delete `server/data/device_health.db` and `python-service/models/*.joblib`, then restart.
+
+# device_health_monitoring
+
